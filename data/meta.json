@@ -1,9 +1,9 @@
 {
-  "ver": "1794837439406",
-  "source_url": "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/249997aa-1eef-4237-93ec-2d319f7881ab/ie_data.xls?ver=1794837439406",
-  "fetched_at": "2026-11-16T16:15:01+00:00",
-  "rows": 1871,
+  "ver": "1796408277969",
+  "source_url": "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/0d0587e6-7cac-4f90-aca1-314aab25f4ae/ie_data.xls?ver=1796408277969",
+  "fetched_at": "2026-12-05T15:51:19+00:00",
+  "rows": 1872,
   "first_date": "1871-01-01",
-  "last_date": "2026-11-01",
-  "footnote": "Nov price is Nov 12th close"
+  "last_date": "2026-12-01",
+  "footnote": "Dec price is Dec 3rd close"
 }
