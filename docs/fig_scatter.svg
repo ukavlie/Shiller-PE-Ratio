@@ -2520,6 +2520,11 @@ L 838.08 286.33588
 L 695.952538 86.4 
 " clip-path="url(#p817eec42b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #4d4d4d"/>
    </g>
+   <g id="line2d_19">
+    <path d="M 51.84 80.4 
+L 838.08 80.4 
+" style="fill: none; stroke: #e3120b; stroke-width: 3"/>
+   </g>
    <g id="patch_3">
     <path d="M 51.84 354.24 
 L 838.08 354.24 
@@ -2653,7 +2658,7 @@ z
    </g>
    <g id="text_18">
     <!-- Annualised real return on US equities over the next 10 years v CAPE at start, 1881-2016 -->
-    <g style="fill: #4d4d4d" transform="translate(51.84 86.4) scale(0.1 -0.1)">
+    <g style="fill: #4d4d4d" transform="translate(51.84 72.324805) scale(0.1 -0.1)">
      <defs>
       <path id="LiberationSans-Italic-24" d="M 3316 0 
 L 3081 1288 
@@ -3411,11 +3416,6 @@ z
      <use xlink:href="#LiberationSans-Italic-19" transform="translate(3863.03125 0)"/>
     </g>
    </g>
-   <g id="patch_4">
-    <path d="M 836.079489 51.5808 
-Q 444.960447 51.5808 53.841405 51.5808 
-" style="fill: none; stroke: #e3120b; stroke-width: 3; stroke-linecap: round"/>
-   </g>
    <g id="text_19">
     <!-- Source: Robert Shiller (shillerdata.com) -->
     <g style="fill: #4d4d4d" transform="translate(51.84 407.808) scale(0.08 -0.08)">
@@ -3694,7 +3694,7 @@ z
    </g>
    <g id="text_20">
     <!-- CAPE and what followed -->
-    <g style="fill: #121212" transform="translate(51.84 70.4) scale(0.13 -0.13)">
+    <g style="fill: #121212" transform="translate(51.84 56.4) scale(0.13 -0.13)">
      <defs>
       <path id="LiberationSans-Bold-26" d="M 2484 663 
 Q 3319 663 3644 1500 
@@ -4025,7 +4025,7 @@ z
      <use xlink:href="#LiberationSans-Bold-47" transform="translate(1111.125 0)"/>
     </g>
    </g>
-   <g id="line2d_19">
+   <g id="line2d_20">
     <defs>
      <path id="mc381863d03" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 

@@ -2019,6 +2019,11 @@ L 802.083945 135.533121
 L 838.08 264.072708 
 " clip-path="url(#p713e41a79e)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #4d4d4d"/>
    </g>
+   <g id="line2d_15">
+    <path d="M 51.84 80.4 
+L 838.08 80.4 
+" style="fill: none; stroke: #e3120b; stroke-width: 3"/>
+   </g>
    <g id="patch_3">
     <path d="M 51.84 375.84 
 L 838.08 375.84 
@@ -2278,7 +2283,7 @@ z
    </g>
    <g id="text_15">
     <!-- Cyclically adjusted price-to-earnings ratio, S&amp;P Composite, 1881-2026 -->
-    <g style="fill: #4d4d4d" transform="translate(51.84 86.4) scale(0.1 -0.1)">
+    <g style="fill: #4d4d4d" transform="translate(51.84 72.324805) scale(0.1 -0.1)">
      <defs>
       <path id="LiberationSans-Italic-26" d="M 4244 1053 
 Q 3850 466 3350 201 
@@ -3080,11 +3085,6 @@ z
      <use xlink:href="#LiberationSans-Italic-19" transform="translate(3058.71875 0)"/>
     </g>
    </g>
-   <g id="patch_4">
-    <path d="M 836.079489 48.7728 
-Q 444.960447 48.7728 53.841405 48.7728 
-" style="fill: none; stroke: #e3120b; stroke-width: 3; stroke-linecap: round"/>
-   </g>
    <g id="text_16">
     <!-- Source: Robert Shiller (shillerdata.com) -->
     <g style="fill: #4d4d4d" transform="translate(51.84 410.5728) scale(0.08 -0.08)">
@@ -3497,7 +3497,7 @@ z
    </g>
    <g id="text_17">
     <!-- Shiller CAPE ratio -->
-    <g style="fill: #121212" transform="translate(51.84 70.4) scale(0.13 -0.13)">
+    <g style="fill: #121212" transform="translate(51.84 56.4) scale(0.13 -0.13)">
      <defs>
       <path id="LiberationSans-Bold-36" d="M 4019 1269 
 Q 4019 622 3539 279 
@@ -3797,7 +3797,7 @@ z
      <use xlink:href="#LiberationSans-Bold-52" transform="translate(794.671875 0)"/>
     </g>
    </g>
-   <g id="line2d_15">
+   <g id="line2d_16">
     <defs>
      <path id="m33b87c8b17" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 

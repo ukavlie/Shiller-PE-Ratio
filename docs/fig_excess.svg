@@ -1984,6 +1984,11 @@ L 802.083945 327.046484
 L 838.08 336.708211 
 " clip-path="url(#p713e41a79e)" style="fill: none; stroke: #121212; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
+   <g id="line2d_15">
+    <path d="M 51.84 80.4 
+L 838.08 80.4 
+" style="fill: none; stroke: #e3120b; stroke-width: 3"/>
+   </g>
    <g id="patch_3">
     <path d="M 51.84 375.84 
 L 838.08 375.84 
@@ -2047,7 +2052,7 @@ z
    </g>
    <g id="text_14">
     <!-- Inverse of CAPE minus real 10-year bond yield, percentage points -->
-    <g style="fill: #4d4d4d" transform="translate(51.84 86.4) scale(0.1 -0.1)">
+    <g style="fill: #4d4d4d" transform="translate(51.84 72.324805) scale(0.1 -0.1)">
      <defs>
       <path id="LiberationSans-Italic-2c" d="M 253 0 
 L 1109 4403 
@@ -2756,11 +2761,6 @@ z
      <use xlink:href="#LiberationSans-Italic-56" transform="translate(2879.203125 0)"/>
     </g>
    </g>
-   <g id="patch_4">
-    <path d="M 836.079489 48.7728 
-Q 444.960447 48.7728 53.841405 48.7728 
-" style="fill: none; stroke: #e3120b; stroke-width: 3; stroke-linecap: round"/>
-   </g>
    <g id="text_15">
     <!-- Source: Robert Shiller (shillerdata.com) -->
     <g style="fill: #4d4d4d" transform="translate(51.84 410.5728) scale(0.08 -0.08)">
@@ -3257,7 +3257,7 @@ z
    </g>
    <g id="text_16">
     <!-- Excess CAPE yield -->
-    <g style="fill: #121212" transform="translate(51.84 70.4) scale(0.13 -0.13)">
+    <g style="fill: #121212" transform="translate(51.84 56.4) scale(0.13 -0.13)">
      <defs>
       <path id="LiberationSans-Bold-28" d="M 428 0 
 L 428 4403 
@@ -3515,7 +3515,7 @@ z
      <use xlink:href="#LiberationSans-Bold-47" transform="translate(844.9375 0)"/>
     </g>
    </g>
-   <g id="line2d_15">
+   <g id="line2d_16">
     <defs>
      <path id="m33b87c8b17" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
