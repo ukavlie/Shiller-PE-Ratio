@@ -2,7 +2,7 @@
 
 Figurene tegnes med matplotlib og Economist-stilen i economist_style.py.
 SVG lagres med tekst som baner og uten tidsstempel, slik at filene bare endres
-naar dataene endres.
+når dataene endres.
 Krever: pandas, numpy, matplotlib
 """
 import json
@@ -151,7 +151,7 @@ main {{ max-width:1000px; margin:0 auto; padding:24px 16px 48px; }}
 h1 {{ font-size:1.6rem; margin:0 0 4px; }}
 .sub {{ color:var(--muted); margin:0 0 20px; font-size:.95rem; }}
 .kpis {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin-bottom:20px; }}
-.kpi {{ border-top:3px solid var(--red); padding-top:6px; }}
+.kpi {{ border-bottom:3px solid var(--red); padding-bottom:8px; }}
 .kl {{ font-size:.8rem; color:var(--muted); }} .kv {{ font-size:1.7rem; font-weight:700; }} .ks {{ font-size:.75rem; color:var(--muted); }}
 .warn {{ border-left:4px solid var(--red); padding:6px 12px; font-size:.9rem; }}
 img {{ width:100%; height:auto; display:block; margin:8px 0; }}
