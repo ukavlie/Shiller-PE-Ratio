@@ -1,13 +1,6 @@
-"""The Economist-stil for matplotlib. Importer modulen for aa aktivere stilen.
-
-Dette er malen din med to smaa tillegg:
-  * 'Liberation Sans' i font.sans-serif (Arial-kompatibel, finnes paa GitHub-runneren)
-  * source_y i economist_title, med samme standardverdi som foer (-0.12), slik at kilden
-    kan flyttes ned naar en figur har x-akseetikett
-"""
+"The Economist-stil for matplotlib. Importer modulen for å aktivere stilen."
 import matplotlib as mpl
 
-# -- The Economist style ------------------------------------------------------
 ECONOMIST_RED = "#E3120B"
 ECONOMIST_BLUE = "#006BA2"
 ECONOMIST_GREY = "#D4D4D4"
@@ -63,17 +56,22 @@ mpl.rcParams.update({
 
 
 def economist_title(ax, title, subtitle=None, source=None, source_y=-0.12):
-    """Economist-style title: red top bar, bold title, optional subtitle and source."""
-    ax.set_title(title, loc='left', fontweight='bold',
-                 fontsize=13, color=ECONOMIST_DARK, pad=16)
+    """Economist-style title: bold title, optional subtitle, red bar UNDER the text, optional source."""
+    from matplotlib.lines import Line2D
+    from matplotlib.transforms import ScaledTranslation
+
+    fig = ax.figure
+    # Rod strek rett over plottomradet, under tittel og undertittel
+    bar_tf = ax.transAxes + ScaledTranslation(0, 6 / 72, fig.dpi_scale_trans)
+    ax.add_line(Line2D([0, 1], [1, 1], transform=bar_tf, color=ECONOMIST_RED, lw=3,
+                       solid_capstyle='butt', clip_on=False))
+    ax.set_title(title, loc='left', fontweight='bold', fontsize=13,
+                 color=ECONOMIST_DARK, pad=30 if subtitle else 16)
     if subtitle:
         ax.annotate(subtitle, xy=(0, 1), xycoords='axes fraction',
+                    xytext=(0, 12), textcoords='offset points', va='bottom',
                     fontsize=10, color='#4D4D4D', style='italic',
                     annotation_clip=False)
-    ax.annotate('', xy=(0, 1.13), xycoords='axes fraction',
-                xytext=(1, 1.13), textcoords='axes fraction',
-                arrowprops=dict(arrowstyle='-', color=ECONOMIST_RED, lw=3),
-                annotation_clip=False)
     if source:
         ax.annotate(f'Source: {source}',
                     xy=(0, source_y), xycoords='axes fraction',
